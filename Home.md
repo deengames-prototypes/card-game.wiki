@@ -8,9 +8,10 @@
 **Note:** Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
 
 ## Basic Cards
+- [x] Aligator
 - Bat
 - Bird
-- Dragon
+- [x] Dragon
 - Elephant
 - Fire
 - Golem/Statue
@@ -18,6 +19,7 @@
 - Snake
 - Super Power
 - Wood
+- [x] Wolf
 
 ## Combined Cards
 - Fire Golem (Fire + Golem)
@@ -34,7 +36,5 @@
 - Metal armour dragon (dragon + metal)
 
 ## Todo: Next Iteration
-- Aligator
-- Wolf
 - Wolf-tail aligator (aligator + wolf)
-- Refine so-s- combinations
+- Refine so-so combinations
