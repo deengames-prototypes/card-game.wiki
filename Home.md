@@ -8,10 +8,10 @@
 **Note:** Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
 
 ## Basic Cards
-- [x] Aligator
+- Alligator
 - Bat
 - Bird
-- [x] Dragon
+- Dragon
 - Elephant
 - Fire
 - Golem/Statue
@@ -19,7 +19,7 @@
 - Snake
 - Super Power
 - Wood
-- [x] Wolf
+- Wolf
 
 ## Combined Cards
 - Fire Golem (Fire + Golem)
