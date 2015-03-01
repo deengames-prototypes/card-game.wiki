@@ -2,7 +2,7 @@
 - Play cards to damage your enemy based out of a random pool
 - Combine cards to form stronger cards in-game
 - Bonuses for number of combines (eg. 2 in a row => +2 damage)
-- Single digit power; net number does damage (eg. you play an 8 card, opponent plays a 5, you do 3 damage)
+- One power and one defense number; this gives us strategies (offensive, defensive, balanced cards)
 
 # Cards
 **Note:** Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
