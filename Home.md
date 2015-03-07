@@ -5,21 +5,22 @@
 - One power and one defense number; this gives us strategies (offensive, defensive, balanced cards)
 
 # Cards
-**Note:** Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
+- Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
+- Design and balance three card types: aggressive (A), balanced (B), and defensive (D).
 
 ## Basic Cards
-- Alligator
-- Bat
-- Bird
-- Dragon
-- Elephant
-- Fire
-- Golem/Statue
-- Metal
-- Snake
-- Super Power
-- Wood
-- Wolf
+- Alligator (A)
+- Bat (B)
+- Bird (D)
+- Dragon (A)
+- Elephant (B)
+- Fire (B)
+- Golem/Statue (D)
+- Metal (D)
+- Snake (A)
+- Super Power (B)
+- Wood (D)
+- Wolf (A)
 
 ## Combined Cards
 - Fire Golem (Fire + Golem)
