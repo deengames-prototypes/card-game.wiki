@@ -27,7 +27,7 @@
 ## Combined Cards
 - Fire Golem (Fire + Golem)
 - Fire Super Power (Fire + Super Power)
-- Baseball Bat (baseball + bat)
+- Baseball Bat (wood + bat)
 - Cannon (wood + metal)
 - hydra (snake + dragon)
 - Flying elephant (bird + elephant)
