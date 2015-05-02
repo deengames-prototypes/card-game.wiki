@@ -7,8 +7,8 @@
 # Cards
 - Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
 - Balance between three card types: aggressive (A), balanced (B), and defensive (D).
-- First-tier (basic) cards have 3-6 points
-- Second-tier (combined) cards have 9-18 points
+- First-tier (basic) cards have 3-6 points (2x6, 1x5, 1x4)
+- Second-tier (combined) cards have 9-18 points (
 
 ## Basic Cards
 - Alligator (A)
@@ -25,19 +25,21 @@
 - Wolf (A)
 
 ## Combined Cards
-- Fire Golem (Fire + Golem)
-- Fire Super Power (Fire + Super Power)
-- Baseball Bat (wood + bat)
-- Cannon (wood + metal)
-- hydra (snake + dragon)
-- Flying elephant (bird + elephant)
-- Wood armour dragon (wood + dragon)
-- Angry flying snake (bat + snake)
-- Tank (elephant + metal)
-- Flying golem (goelm + bird)
-- Bat super power (super power + bat)
-- Metal armour dragon (dragon + metal)
+- Fire Golem (Fire + Golem) (B)
+- Fire Super Power (Fire + Super Power) (D)
+- Baseball Bat (wood + bat) (A)
+- Cannon (wood + metal) (A)
+- hydra (snake + dragon) (A)
+- Flying elephant (bird + elephant) (D)
+- Wood armour dragon (wood + dragon) (B)
+- Angry flying snake (bat + snake) (A)
+- Tank (elephant + metal) (B)
+- Flying golem (golem + bird) (D)
+- Bat super power (super power + bat) (B)
+- Metal armour dragon (dragon + metal) (B)
 
 ## Todo: Next Iteration
-- Wolf-tail aligator (aligator + wolf)
 - Refine so-so combinations
+- Wolf-tail aligator (aligator + wolf)
+- Some cards have no combos (eg. alligator)
+- Fire Super Power shouldn't be D
