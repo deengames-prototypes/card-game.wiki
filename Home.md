@@ -10,35 +10,42 @@
 - First-tier (basic) cards have 3-6 points (2x6, 1x5, 1x4)
 - Second-tier (combined) cards have 9-18 points (
 
-## Basic Cards
+## Aggressive Cards
+### Tier 1
 - Alligator (A)
-- Bat (B)
-- Bird (D)
 - Dragon (A)
-- Elephant (B)
-- Fire (B)
-- Golem/Statue (D)
-- Metal (D)
-- Snake (A)
-- Super Power (B)
-- Wood (D)
 - Wolf (A)
-
-## Combined Cards
-- Fire Golem (Fire + Golem) (B)
-- Fire Super Power (Fire + Super Power) (D)
+- Snake (A)
+### Tier 2
 - Baseball Bat (wood + bat) (A)
 - Cannon (wood + metal) (A)
 - hydra (snake + dragon) (A)
-- Flying elephant (bird + elephant) (D)
-- Wood armour dragon (wood + dragon) (B)
 - Angry flying snake (bat + snake) (A)
-- Tank (elephant + metal) (B)
-- Flying golem (golem + bird) (D)
+
+## Balanced Cards
+### Tier 1
+- Bat (B)
+- Elephant (B)
+- Fire (B)
+- Super Power (B)
+### Tier 2
+- Fire Golem (Fire + Golem) (B)
+- Wood armour dragon (wood + dragon) (B)
 - Bat super power (super power + bat) (B)
 - Metal armour dragon (dragon + metal) (B)
+## Defensive Cards
+### Tier 1
+- Wood (D)
+- Bird (D)
+- Golem/Statue (D)
+- Metal (D)
+### Tier 2
+- Tank (elephant + metal) (D)
+- Fire Super Power (Fire + Super Power) (D)
+- Flying elephant (bird + elephant) (D)
+- Flying golem (golem + bird) (D)
 
-## Todo: Next Iteration
+# Todo: Next Iteration
 - Refine so-so combinations
 - Wolf-tail aligator (aligator + wolf)
 - Some cards have no combos (eg. alligator)
