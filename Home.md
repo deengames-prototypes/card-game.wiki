@@ -16,6 +16,7 @@
 - Dragon (A)
 - Wolf (A)
 - Snake (A)
+
 ### Tier 2
 - Baseball Bat (wood + bat) (A)
 - Cannon (wood + metal) (A)
@@ -28,6 +29,7 @@
 - Elephant (B)
 - Fire (B)
 - Super Power (B)
+
 ### Tier 2
 - Fire Golem (Fire + Golem) (B)
 - Wood armour dragon (wood + dragon) (B)
@@ -40,6 +42,7 @@
 - Bird (D)
 - Golem/Statue (D)
 - Metal (D)
+
 ### Tier 2
 - Tank (elephant + metal) (D)
 - Fire Super Power (Fire + Super Power) (D)
