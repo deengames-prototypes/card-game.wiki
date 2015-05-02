@@ -33,6 +33,7 @@
 - Wood armour dragon (wood + dragon) (B)
 - Bat super power (super power + bat) (B)
 - Metal armour dragon (dragon + metal) (B)
+
 ## Defensive Cards
 ### Tier 1
 - Wood (D)
