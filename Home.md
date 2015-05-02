@@ -8,7 +8,7 @@
 - Current iteration has only two levels of cards: basic cards and combined (from basic) cards.
 - Balance between three card types: aggressive (A), balanced (B), and defensive (D).
 - First-tier (basic) cards have 3-6 points (2x6, 1x5, 1x4)
-- Second-tier (combined) cards have 9-18 points (
+- Second-tier (combined) cards have 9-18 points (18, 16, 14, 12)
 
 ## Aggressive Cards
 ### Tier 1
